@@ -82,6 +82,19 @@ CI runs on the `nb-runner-arm64` self-hosted runner — never `ubuntu-latest`. S
 - **Copyright header** on source files: `Copyright (c) Northbridge Security AB. All rights reserved.`
 - **No secrets** in code, commits, or issues — use environment variables, GitHub Secrets, or 1Password `op://` references
 
+## Issues
+
+Every repository without its own `.github/ISSUE_TEMPLATE/` folder uses the four
+issue forms in this repository: Epic, Story, Task and Bug Report. Use a story
+when a user would notice the change and a task when no user would. A bug names
+the acceptance criterion it breaks; if none covers the behaviour, write a story.
+
+The forms are copied from the shared source in
+[ai-toolkit](https://github.com/lekman/ai-toolkit/blob/main/practices/factory/issue-templates/README.md),
+which explains each type and the known limits. An issue created with
+`gh issue create` or the API skips the form, so write each of the form's fields
+as a heading in the issue body.
+
 ## Security
 
 - Report vulnerabilities per [SECURITY.md](SECURITY.md) — never via public issues, pull requests, or chat. Email [security@north-bridge.se](mailto:security@north-bridge.se).
